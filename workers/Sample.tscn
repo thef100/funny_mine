@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://ridwg8ynovcf"]
+
+[node name="Sample" type="RigidBody2D"]
+gravity_scale = 0.0

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://c8dmptjf6g0mn"]
+
+[ext_resource type="Script" uid="uid://ciopcsvx63wg8" path="res://scripts/cursor.gd" id="1_bx2e2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xj4m8"]
+size = Vector2(2, 2)
+
+[node name="Cursor" type="Area2D"]
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("1_bx2e2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_xj4m8")

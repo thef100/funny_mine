@@ -1,0 +1,33 @@
+[gd_scene load_steps=5 format=3 uid="uid://cjt08il33pwye"]
+
+[ext_resource type="Texture2D" uid="uid://cdtdt154l18d2" path="res://icon.svg" id="1_hmdyw"]
+[ext_resource type="Script" uid="uid://dr1thvkoq6vvi" path="res://builds/sample.gd" id="1_yj2xm"]
+[ext_resource type="PackedScene" uid="uid://hhmul1eiqvj6" path="res://ui/about_pannel.tscn" id="2_wih7s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yj2xm"]
+size = Vector2(132, 102)
+
+[node name="Sample" type="StaticBody2D" node_paths=PackedStringArray("about_pannel", "sprite", "selection_area")]
+script = ExtResource("1_yj2xm")
+about_pannel = NodePath("About_pannel")
+sprite = NodePath("Icon")
+selection_area = NodePath("Cursor_area")
+
+[node name="Icon" type="Sprite2D" parent="."]
+texture = ExtResource("1_hmdyw")
+
+[node name="About_pannel" parent="." instance=ExtResource("2_wih7s")]
+visible = false
+offset_left = -218.0
+offset_top = -273.0
+offset_right = 218.0
+offset_bottom = -81.0
+pivot_offset = Vector2(218, 96)
+
+[node name="Cursor_area" type="Area2D" parent="."]
+collision_layer = 8
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cursor_area"]
+position = Vector2(1, -4)
+shape = SubResource("RectangleShape2D_yj2xm")

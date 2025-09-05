@@ -1,0 +1,25 @@
+[gd_scene load_steps=6 format=3 uid="uid://bpgxy2sund6m0"]
+
+[ext_resource type="PackedScene" uid="uid://c8dmptjf6g0mn" path="res://scenes/crutches/cursor.tscn" id="1_kuc87"]
+[ext_resource type="PackedScene" uid="uid://cjt08il33pwye" path="res://builds/sample.tscn" id="2_321g5"]
+[ext_resource type="Script" uid="uid://ba4e4w4nv07pm" path="res://builds/building_build.gd" id="3_cqucs"]
+[ext_resource type="Texture2D" uid="uid://cdtdt154l18d2" path="res://icon.svg" id="4_1llb7"]
+[ext_resource type="Script" uid="uid://rirna2vebukw" path="res://addons/strategy_cam/strategy_camera.gd" id="5_1llb7"]
+
+[node name="world" type="Node2D"]
+
+[node name="Cursor" parent="." instance=ExtResource("1_kuc87")]
+
+[node name="building_bilds" type="StaticBody2D" parent="." node_paths=PackedStringArray("sprite")]
+script = ExtResource("3_cqucs")
+sprite = NodePath("Icon")
+building = ExtResource("2_321g5")
+metadata/_custom_type_script = "uid://ba4e4w4nv07pm"
+
+[node name="Icon" type="Sprite2D" parent="building_bilds"]
+position = Vector2(3, -17)
+texture = ExtResource("4_1llb7")
+
+[node name="StrategyCamera" type="Camera2D" parent="."]
+script = ExtResource("5_1llb7")
+metadata/_custom_type_script = "uid://rirna2vebukw"

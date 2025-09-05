@@ -1,0 +1,25 @@
+[gd_scene load_steps=2 format=3 uid="uid://dm48i8n04rk7a"]
+
+[ext_resource type="PackedScene" uid="uid://hhmul1eiqvj6" path="res://ui/about_pannel.tscn" id="1_rsedm"]
+
+[node name="About_build_pannel" instance=ExtResource("1_rsedm")]
+
+[node name="now_works" type="HBoxContainer" parent="VBoxContainer" index="2"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/now_works" index="0"]
+layout_mode = 2
+text = "Сейчас работает:"
+
+[node name="Label2" type="Label" parent="VBoxContainer/now_works" index="1"]
+layout_mode = 2
+
+[node name="now_works2" type="HBoxContainer" parent="VBoxContainer" index="3"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/now_works2" index="0"]
+layout_mode = 2
+text = "Производит:"
+
+[node name="Label2" type="Label" parent="VBoxContainer/now_works2" index="1"]
+layout_mode = 2
